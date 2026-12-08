@@ -51,7 +51,7 @@
 <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" alt="Animated Gif" width="100%" />
 </td>
 <td align="left" width="55%" style="vertical-align: middle; padding: 20px;">
-<h3>Hey there! I'm Rohan Byale 👋</h3>
+<h3 font=Neue+Machina >Hey there! I'm Rohan Byale 👋</h3>
 <p>
 I am a passionate <b>Full Stack Developer</b> and <b>Software Engineer</b> specializing in building high-performance web applications using the <b>MERN Stack</b> (MongoDB, Express, React, Node.js) and <b>Java Spring Boot</b>. 
 </p>
