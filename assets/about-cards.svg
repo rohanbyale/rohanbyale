@@ -78,18 +78,21 @@
   <text x="552" y="205" class="symbol">↗</text>
 
   <!-- CARD 3 -->
+
+  <!-- CARD 3 -->
   <rect x="609" y="5" width="285" height="220" rx="16"
         fill="url(#bg3)" stroke="#5B4931" stroke-width="1.2"/>
 
   <circle cx="849" cy="55" r="29" fill="#E6FF2B" opacity="0.08"/>
-  <text x="830" y="65" class="symbol">⌘</text>
+  <text x="830" y="65" class="symbol">✳</text>
 
-  <text x="629" y="37" class="label">03 — COMMUNITY</text>
-  <text x="629" y="103" class="title">Open Source</text>
-  <text x="629" y="132" class="desc">GitHub · Collaboration</text>
-  <text x="629" y="153" class="desc">Learning and building together</text>
+  <text x="629" y="37" class="label">03 — CREATION</text>
+  <text x="629" y="103" class="title">Creative Dev</text>
+  <text x="629" y="132" class="desc">Three.js · GSAP · Motion</text>
+  <text x="629" y="153" class="desc">Crafting immersive web experiences</text>
 
   <path d="M629 180 H874" stroke="#514536" stroke-width="1"/>
-  <text x="629" y="205" class="number">CONTRIBUTE. LEARN. GROW.</text>
+  <text x="629" y="205" class="number">DESIGN. ANIMATE. CREATE.</text>
   <text x="854" y="205" class="symbol">↗</text>
+
 </svg>
