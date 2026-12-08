@@ -188,6 +188,9 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
 </table>
 
 </div>
+<p align="center">
+  <img src="./assets/about-cards.svg" width="100%" alt="About me: Full Stack Developer, AI Projects Builder, Open Source Contributor" />
+</p>
 
 ## 📊 Analytics 
 
