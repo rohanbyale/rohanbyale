@@ -39,7 +39,7 @@
 
  
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Neue+Machina&size=24&pause=1000&color=FFFF00&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;AI+Projects+Builder;Open+Source+Enthusiast;Always+Learning+🚀" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Neue+Machina&size=24&pause=1000&color=FFFF00&center=true&vCenter=true&width=600&lines=MERN+Stack+Developer;AI+Projects+Builder;JAVA+FULLSTACK+DEVELOPER;Always+Learning+🚀" alt="Typing SVG" />
 </p>
 
 
