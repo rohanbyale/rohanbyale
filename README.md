@@ -3,7 +3,9 @@
   <img src="./assets/Frozen Eyes, Burning Rage ❄️👁️🔥.jpg" alt="Profile Banner" width="100%" height="190" />
 </div>
 
-## 🌐 Socials 
+<p align="left">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Arial&size=22&weight=700&duration=999999&pause=999999&color=E6FF2B&width=180&height=35&lines=🌐+Socials" alt="Socials" />
+</p>
 
 <div align="center">
 
