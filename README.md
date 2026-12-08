@@ -1,5 +1,5 @@
 
-  <img src="./assets/Frozen Eyes, Burning Rage ❄️👁️🔥.jpg" alt="Profile Banner" width="100%" height="190" />
+  <img src="./assets/Neon Full Stack Developer Banner.png" alt="Profile Banner" width="100%" height="190" />
 </div>
 
 
