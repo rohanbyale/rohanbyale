@@ -1,4 +1,4 @@
-
+<img width="936" height="273" alt="image" src="https://github.com/user-attachments/assets/a8f5c646-52d5-493c-88f0-bdba43add79d" />
 <div align="center">
   <img src="./assets/Frozen Eyes, Burning Rage ❄️👁️🔥.jpg" alt="Profile Banner" width="100%" height="190" />
 </div>
