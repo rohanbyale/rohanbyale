@@ -1,98 +1,103 @@
 
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230">
   <defs>
-    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#20251A"/>
-      <stop offset="100%" stop-color="#111411"/>
-    </linearGradient>
-    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#202126"/>
-      <stop offset="100%" stop-color="#121318"/>
-    </linearGradient>
-    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#262119"/>
-      <stop offset="100%" stop-color="#15120F"/>
-    </linearGradient>
     <style>
-      .label {
-        fill: #E6FF2B;
+      text {
         font-family: Arial, sans-serif;
+      }
+
+      .label {
         font-size: 11px;
         font-weight: bold;
         letter-spacing: 2px;
       }
+
       .title {
-        fill: #FFFFFF;
-        font-family: Arial, sans-serif;
         font-size: 27px;
         font-weight: bold;
       }
+
       .desc {
-        fill: #B0B0B0;
-        font-family: Arial, sans-serif;
         font-size: 13px;
       }
+
       .symbol {
-        fill: #E6FF2B;
-        font-family: Arial, sans-serif;
         font-size: 25px;
       }
+
       .number {
-        fill: #777777;
-        font-family: Arial, sans-serif;
         font-size: 12px;
       }
+
+      /* CARD 1 - ELITE BLUE */
+      .label1 { fill: #D1FF42; }
+      .title1 { fill: #FFFFFF; }
+      .desc1 { fill: #C7D1DD; }
+      .symbol1 { fill: #D1FF42; }
+      .number1 { fill: #C7D1DD; }
+
+      /* CARD 2 - VOLT LIME */
+      .label2 { fill: #0251B0; }
+      .title2 { fill: #0251B0; }
+      .desc2 { fill: #202126; }
+      .symbol2 { fill: #0251B0; }
+      .number2 { fill: #0251B0; }
+
+      /* CARD 3 - BLUE */
+      .label3 { fill: #0251B0; }
+      .title3 { fill: #0251B0; }
+      .desc3 { fill: #202126; }
+      .symbol3 { fill: #0251B0; }
+      .number3 { fill: #596579; }
     </style>
   </defs>
 
   <!-- CARD 1 -->
   <rect x="5" y="5" width="285" height="220" rx="16"
-        fill="url(#bg1)" stroke="#59652A" stroke-width="1.2"/>
+        fill="#0251B0" stroke="#59652A" stroke-width="1.2"/>
 
-  <circle cx="245" cy="55" r="29" fill="#0251B0" opacity="0.08"/>
-  <text x="225" y="64" class="symbol">&lt;/&gt;</text>
+  <circle cx="245" cy="55" r="29" fill="#D1FF42" opacity="0.08"/>
+  <text x="225" y="64" class="symbol symbol1">&lt;/&gt;</text>
 
-  <text x="25" y="37" class="label">01 — DEVELOPMENT</text>
-  <text x="25" y="103" class="title">Full Stack</text>
-  <text x="25" y="132" class="desc">Java · React · SQL</text>
-  <text x="25" y="153" class="desc">Building modern web applications</text>
+  <text x="25" y="37" class="label label1">01 — DEVELOPMENT</text>
+  <text x="25" y="103" class="title title1">Full Stack</text>
+  <text x="25" y="132" class="desc desc1">Java · React · SQL</text>
+  <text x="25" y="153" class="desc desc1">Building modern web applications</text>
 
-  <path d="M25 180 H270" stroke="#414936" stroke-width="1"/>
-  <text x="25" y="205" class="number">DESIGN. DEVELOP. DEPLOY.</text>
-  <text x="250" y="205" class="symbol">↗</text>
+  <path d="M25 180 H270" stroke="#C7D1DD" stroke-width="1" opacity="0.35"/>
+  <text x="25" y="205" class="number number1">DESIGN. DEVELOP. DEPLOY.</text>
+  <text x="250" y="205" class="symbol symbol1">↗</text>
 
   <!-- CARD 2 -->
   <rect x="307" y="5" width="285" height="220" rx="16"
-        fill="url(#bg2)" stroke="#41434C" stroke-width="1.2"/>
+        fill="#D1FF42" stroke="#41434C" stroke-width="1.2"/>
 
-  <circle cx="547" cy="55" r="29" fill="#E6FF2B" opacity="0.08"/>
-  <text x="527" y="65" class="symbol">✳</text>
+  <circle cx="547" cy="55" r="29" fill="#0251B0" opacity="0.08"/>
+  <text x="527" y="65" class="symbol symbol2">✳</text>
 
-  <text x="327" y="37" class="label">02 — INNOVATION</text>
-  <text x="327" y="103" class="title">AI Builder</text>
-  <text x="327" y="132" class="desc">GenAI · APIs · MERN</text>
-  <text x="327" y="153" class="desc">Turning ideas into intelligent products</text>
+  <text x="327" y="37" class="label label2">02 — INNOVATION</text>
+  <text x="327" y="103" class="title title2">AI Builder</text>
+  <text x="327" y="132" class="desc desc2">GenAI · APIs · MERN</text>
+  <text x="327" y="153" class="desc desc2">Turning ideas into intelligent products</text>
 
-  <path d="M327 180 H572" stroke="#41434C" stroke-width="1"/>
-  <text x="327" y="205" class="number">THINK. CREATE. INNOVATE.</text>
-  <text x="552" y="205" class="symbol">↗</text>
-
-  <!-- CARD 3 -->
+  <path d="M327 180 H572" stroke="#0251B0" stroke-width="1" opacity="0.3"/>
+  <text x="327" y="205" class="number number2">THINK. CREATE. INNOVATE.</text>
+  <text x="552" y="205" class="symbol symbol2">↗</text>
 
   <!-- CARD 3 -->
   <rect x="609" y="5" width="285" height="220" rx="16"
-        fill="url(#bg3)" stroke="#5B4931" stroke-width="1.2"/>
+        fill="#C7D1DD" stroke="#5B4931" stroke-width="1.2"/>
 
-  <circle cx="849" cy="55" r="29" fill="#E6FF2B" opacity="0.08"/>
-  <text x="830" y="65" class="symbol">✳</text>
+  <circle cx="849" cy="55" r="29" fill="#0251B0" opacity="0.08"/>
+  <text x="830" y="65" class="symbol symbol3">✳</text>
 
-  <text x="629" y="37" class="label">03 — CREATION</text>
-  <text x="629" y="103" class="title">Creative Dev</text>
-  <text x="629" y="132" class="desc">Three.js · GSAP · Motion</text>
-  <text x="629" y="153" class="desc">Crafting immersive web experiences</text>
+  <text x="629" y="37" class="label label3">03 — CREATION</text>
+  <text x="629" y="103" class="title title3">Creative Dev</text>
+  <text x="629" y="132" class="desc desc3">Three.js · GSAP · Motion</text>
+  <text x="629" y="153" class="desc desc3">Crafting immersive web experiences</text>
 
-  <path d="M629 180 H874" stroke="#514536" stroke-width="1"/>
-  <text x="629" y="205" class="number">DESIGN. ANIMATE. CREATE.</text>
-  <text x="854" y="205" class="symbol">↗</text>
+  <path d="M629 180 H874" stroke="#0251B0" stroke-width="1" opacity="0.3"/>
+  <text x="629" y="205" class="number number3">DESIGN. ANIMATE. CREATE.</text>
+  <text x="854" y="205" class="symbol symbol3">↗</text>
 
 </svg>
