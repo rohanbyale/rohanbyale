@@ -3,50 +3,52 @@
   <defs>
     <style>
       text {
-        font-family: Neue Machina;
+        font-family: "Neue Machina", "Arial", sans-serif;
       }
 
       .label {
         font-size: 11px;
-        font-weight: bold;
-        letter-spacing: 2px;
+        font-weight: 800;
+        letter-spacing: 1.5px;
       }
 
       .title {
-        font-size: 27px;
-        font-weight: bold;
+        font-size: 29px;
+        font-weight: 900;
+        letter-spacing: -1px;
       }
 
       .desc {
         font-size: 13px;
+        font-weight: 600;
       }
 
       .symbol {
         font-size: 25px;
+        font-weight: bold;
       }
 
       .number {
-        font-size: 12px;
+        font-size: 10px;
+        font-weight: 800;
+        letter-spacing: 1px;
       }
 
-      /* CARD 1 - ELITE BLUE */
       .label1 { fill: #D1FF42; }
       .title1 { fill: #FFFFFF; }
-      .desc1 { fill: #C7D1DD; }
+      .desc1 { fill: #E4ECF7; }
       .symbol1 { fill: #D1FF42; }
       .number1 { fill: #C7D1DD; }
 
-      /* CARD 2 - VOLT LIME */
       .label2 { fill: #0251B0; }
       .title2 { fill: #0251B0; }
-      .desc2 { fill: #202126; }
+      .desc2 { fill: #172B43; }
       .symbol2 { fill: #0251B0; }
       .number2 { fill: #0251B0; }
 
-      /* CARD 3 - BLUE */
       .label3 { fill: #0251B0; }
       .title3 { fill: #0251B0; }
-      .desc3 { fill: #202126; }
+      .desc3 { fill: #26384D; }
       .symbol3 { fill: #0251B0; }
       .number3 { fill: #596579; }
     </style>
@@ -54,9 +56,9 @@
 
   <!-- CARD 1 -->
   <rect x="5" y="5" width="285" height="220" rx="16"
-        fill="#0251B0" stroke="#59652A" stroke-width="1.2"/>
+        fill="#0251B0" stroke="#3675C0" stroke-width="1.2"/>
 
-  <circle cx="245" cy="55" r="29" fill="#D1FF42" opacity="0.08"/>
+  <circle cx="245" cy="55" r="29" fill="#D1FF42" opacity="0.10"/>
   <text x="225" y="64" class="symbol symbol1">&lt;/&gt;</text>
 
   <text x="25" y="37" class="label label1">01 — DEVELOPMENT</text>
@@ -70,7 +72,7 @@
 
   <!-- CARD 2 -->
   <rect x="307" y="5" width="285" height="220" rx="16"
-        fill="#D1FF42" stroke="#41434C" stroke-width="1.2"/>
+        fill="#D1FF42" stroke="#B2E52E" stroke-width="1.2"/>
 
   <circle cx="547" cy="55" r="29" fill="#0251B0" opacity="0.08"/>
   <text x="527" y="65" class="symbol symbol2">✳</text>
@@ -86,7 +88,7 @@
 
   <!-- CARD 3 -->
   <rect x="609" y="5" width="285" height="220" rx="16"
-        fill="#C7D1DD" stroke="#5B4931" stroke-width="1.2"/>
+        fill="#C7D1DD" stroke="#AAB8CA" stroke-width="1.2"/>
 
   <circle cx="849" cy="55" r="29" fill="#0251B0" opacity="0.08"/>
   <text x="830" y="65" class="symbol symbol3">✳</text>
