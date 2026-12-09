@@ -55,7 +55,7 @@
 </td>
 <td align="left" width="55%" style="vertical-align: middle; padding: 20px;">
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Neue+Machina&size=28&color=FFFF00&center=true&vCenter=true&width=600&height=60&lines=Hey+there!+I'm+Rohan+Byale+👋" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Neue+Machina&size=28&color=1400C3&center=true&vCenter=true&width=600&height=60&lines=Hey+there!+I'm+Rohan+Byale+👋" />
 </p>
 <p>
 I am a passionate <b>Full Stack Developer</b> and <b>Software Engineer</b> specializing in building high-performance web applications using the <b>MERN Stack</b> (MongoDB, Express, React, Node.js) and <b>Java Spring Boot</b>. 
