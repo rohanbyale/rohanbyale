@@ -49,7 +49,7 @@
   <rect x="5" y="5" width="285" height="220" rx="16"
         fill="url(#bg1)" stroke="#59652A" stroke-width="1.2"/>
 
-  <circle cx="245" cy="55" r="29" fill="#E6FF2B" opacity="0.08"/>
+  <circle cx="245" cy="55" r="29" fill="#FFF" opacity="0.08"/>
   <text x="225" y="64" class="symbol">&lt;/&gt;</text>
 
   <text x="25" y="37" class="label">01 — DEVELOPMENT</text>
