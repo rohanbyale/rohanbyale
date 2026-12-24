@@ -209,13 +209,15 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
 </table>
 
 ### Contribution Streak
-<table>
-<tr>
-<td align="center">
-<img src="https://streak-stats.demolab.com?user=rohanbyale&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</td>
-</tr>
-</table>
+
+<div align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=rohanbyale&background=0D1117&border=0251B0&stroke=0251B0&ring=D1FF42&fire=D1FF42&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D1FF42&sideLabels=E4ECF7&dates=8B949E&hide_border=false"
+    width="100%"
+    alt="Rohan's GitHub Streak Stats"
+  />
+</div>
+
 
 
 <table>
