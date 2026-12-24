@@ -199,9 +199,8 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
 <tr>
 <td align="center">
   
-![](https://github-readme-stats.shion.dev/api?username=rohanbyale&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-  <img
-  src="https://github-stats-extended.vercel.app/api?username=rohanbyale&theme=dark&hide_border=true&include_all_commits=true&count_private=false"
+<img
+  src="https://github-stats-extended.vercel.app/api?username=rohanbyale&bg_color=0D1117&title_color=D1FF42&text_color=E4ECF7&icon_color=D1FF42&border_color=0251B0&show_icons=true&hide_border=false"
   width="100%"
   alt="GitHub Stats"
 />
