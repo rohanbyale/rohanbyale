@@ -213,7 +213,7 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
 <div align="center">
   <img
     src="https://streak-stats.demolab.com?user=rohanbyale&background=0D1117&border=0251B0&stroke=0251B0&ring=D1FF42&fire=D1FF42&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D1FF42&sideLabels=E4ECF7&dates=8B949E&hide_border=false"
-    width="100%"
+    width="65%"
     alt="Rohan's GitHub Streak Stats"
   />
 </div>
