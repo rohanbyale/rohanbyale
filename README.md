@@ -1,9 +1,4 @@
 
-## Beyond Code
-
-<div align="center">
-  <img src="assets/beyondcode.svg" width="100%" alt="Beyond Code - Gaming, DJing, Cricket and Side Projects"/>
-</div>
   <img src="./assets/Neon Full Stack Developer Banner.png" alt="Profile Banner" width="100%" height="190" />
 </div>
 
