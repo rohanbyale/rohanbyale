@@ -191,19 +191,20 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
   <img src="./assets/about-cards.svg" width="100%" alt="About me: Full Stack Developer, AI Projects Builder, Open Source Contributor" />
 </p>
 
-## 📊 Analytics 
+## 📊 Analytics
 
 <div align="center">
 
 <table>
 <tr>
 <td align="center">
-  
+
 <img
   src="https://github-stats-extended.vercel.app/api?username=rohanbyale&bg_color=0D1117&title_color=D1FF42&text_color=E4ECF7&icon_color=D1FF42&border_color=0251B0&show_icons=true&hide_border=false"
   width="100%"
   alt="GitHub Stats"
 />
+
 </td>
 </tr>
 </table>
@@ -218,19 +219,19 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
   />
 </div>
 
+<br/><br/>
 
+### Most Used Languages
 
 <div align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanbyale&layout=compact&bg_color=0D1117&title_color=D1FF42&text_color=E4ECF7&border_color=0251B0&hide_border=false"
-    width="45%"
-    height="150"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanbyale&layout=compact&bg_color=0D1117&title_color=D1FF42&text_color=E4ECF7&border_color=0251B0&hide_border=false&langs_count=8"
+    width="60%"
     alt="Most Used Languages"
   />
 </div>
 
 </div>
-
 
 
 ## Beyond Code
