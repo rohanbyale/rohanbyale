@@ -1,13 +1,4 @@
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/ROLE-JAVA%20%2B%20MERN%20DEVELOPER-0D1117?style=for-the-badge&labelColor=0251B0" />
-<img src="https://img.shields.io/badge/FOCUS-FULL%20STACK-0D1117?style=for-the-badge&labelColor=0251B0" />
-<img src="https://img.shields.io/badge/MINDSET-ALWAYS%20BUILDING-0D1117?style=for-the-badge&labelColor=D1FF42" />
-
-</div>
-
-
   <img src="./assets/Neon Full Stack Developer Banner.png" alt="Profile Banner" width="100%" height="190" />
 </div>
 
