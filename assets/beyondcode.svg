@@ -30,7 +30,7 @@
   <text x="25" y="37" class="label" fill="#D1FF42">01 — ENTERTAINMENT</text>
   <text x="25" y="103" class="title" fill="#FFFFFF">Gaming</text>
 
-  <image href="https://i.pinimg.com/736x/c5/21/64/c521649a9f031192248c9a779e8713a8.jpg"
+  <image href=""assets/download.jpg"
          x="205" y="65" width="65" height="65"
          preserveAspectRatio="xMidYMid slice"
          clip-path="url(#gameClip)"/>
