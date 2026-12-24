@@ -1,4 +1,12 @@
 
+## 🎧 Current Coding Mood
+
+<div align="center">
+
+<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=novatorem&show_offline=true&background_color=0D1117&interchange=false&bar_color=D1FF42&bar_color_cover=false" width="80%" />
+
+</div>
+
   <img src="./assets/Neon Full Stack Developer Banner.png" alt="Profile Banner" width="100%" height="190" />
 </div>
 
