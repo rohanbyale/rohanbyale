@@ -290,4 +290,16 @@ Learning & building
 <div align="center">
   <img src="./assets/d9916e068eb164b2e7c916fa5ea620cc.jpg" alt="Profile Banner" width="100%" height="150" />
 </div>
+
+
+<div align="center">
+
+<img
+  src="https://github-profile-trophy.vercel.app/?username=rohanbyale&theme=onestar&no-frame=false&no-bg=true&margin-w=8&row=1"
+  width="100%"
+  alt="GitHub Trophies"
+/>
+
+</div>
+
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
