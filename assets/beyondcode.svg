@@ -1,0 +1,105 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230">
+  <defs>
+    <style>
+      text { font-family: "Neue Machina", Arial, sans-serif; }
+      .label { font-size: 11px; font-weight: 800; letter-spacing: 1.5px; }
+      .title { font-size: 29px; font-weight: 900; letter-spacing: -1px; }
+      .desc { font-size: 13px; font-weight: 600; }
+      .number { font-size: 10px; font-weight: 800; letter-spacing: 1px; }
+    </style>
+
+    <clipPath id="gameClip">
+      <rect x="205" y="65" width="65" height="65" rx="12"/>
+    </clipPath>
+    <clipPath id="djClip">
+      <rect x="507" y="65" width="65" height="65" rx="12"/>
+    </clipPath>
+    <clipPath id="cricketClip">
+      <rect x="809" y="65" width="65" height="65" rx="12"/>
+    </clipPath>
+    <clipPath id="projectClip">
+      <rect x="1110" y="65" width="65" height="65" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <!-- CARD 1: GAMING -->
+  <rect x="5" y="5" width="285" height="220" rx="16"
+        fill="#0251B0" stroke="#3675C0" stroke-width="1.2"/>
+
+  <text x="25" y="37" class="label" fill="#D1FF42">01 — ENTERTAINMENT</text>
+  <text x="25" y="103" class="title" fill="#FFFFFF">Gaming</text>
+
+  <image href="https://images.unsplash.com/photo-1542751371-adc38448a05e?w=200"
+         x="205" y="65" width="65" height="65"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#gameClip)"/>
+
+  <text x="25" y="153" class="desc" fill="#E4ECF7">Grinding games and leveling up</text>
+  <text x="25" y="173" class="desc" fill="#E4ECF7">PC · Console · Multiplayer</text>
+
+  <path d="M25 188 H270" stroke="#C7D1DD" opacity="0.35"/>
+  <text x="25" y="210" class="number" fill="#C7D1DD">PLAY. COMPETE. REPEAT.</text>
+  <text x="250" y="210" font-size="25" fill="#D1FF42">↗</text>
+
+
+  <!-- CARD 2: DJING -->
+  <rect x="307" y="5" width="285" height="220" rx="16"
+        fill="#D1FF42" stroke="#B2E52E" stroke-width="1.2"/>
+
+  <text x="327" y="37" class="label" fill="#0251B0">02 — MUSIC</text>
+  <text x="327" y="103" class="title" fill="#0251B0">DJing</text>
+
+  <image href="https://images.unsplash.com/photo-1571266028243-d220c9c3b3e3?w=200"
+         x="507" y="65" width="65" height="65"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#djClip)"/>
+
+  <text x="327" y="153" class="desc" fill="#172B43">Spinning tracks and creating vibes</text>
+  <text x="327" y="173" class="desc" fill="#172B43">Beats · Mixing · Music</text>
+
+  <path d="M327 188 H572" stroke="#0251B0" opacity="0.3"/>
+  <text x="327" y="210" class="number" fill="#0251B0">MIX. FEEL. REPEAT.</text>
+  <text x="552" y="210" font-size="25" fill="#0251B0">↗</text>
+
+
+  <!-- CARD 3: CRICKET -->
+  <rect x="609" y="5" width="285" height="220" rx="16"
+        fill="#C7D1DD" stroke="#AAB8CA" stroke-width="1.2"/>
+
+  <text x="629" y="37" class="label" fill="#0251B0">03 — SPORTS</text>
+  <text x="629" y="103" class="title" fill="#0251B0">Cricket</text>
+
+  <image href="https://images.unsplash.com/photo-1531415074968-036ba1b575da?w=200"
+         x="809" y="65" width="65" height="65"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#cricketClip)"/>
+
+  <text x="629" y="153" class="desc" fill="#26384D">Passion for playing the game</text>
+  <text x="629" y="173" class="desc" fill="#26384D">Batting · Bowling · Teamwork</text>
+
+  <path d="M629 188 H874" stroke="#0251B0" opacity="0.3"/>
+  <text x="629" y="210" class="number" fill="#596579">PLAY. PERFORM. WIN.</text>
+  <text x="854" y="210" font-size="25" fill="#0251B0">↗</text>
+
+
+  <!-- CARD 4: SIDE PROJECTS -->
+  <rect x="911" y="5" width="284" height="220" rx="16"
+        fill="#172B43" stroke="#344C69" stroke-width="1.2"/>
+
+  <text x="931" y="37" class="label" fill="#D1FF42">04 — EXPLORATION</text>
+  <text x="931" y="103" class="title" fill="#FFFFFF">Side Projects</text>
+
+  <image href="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=200"
+         x="1110" y="65" width="65" height="65"
+         preserveAspectRatio="xMidYMid slice"
+         clip-path="url(#projectClip)"/>
+
+  <text x="931" y="153" class="desc" fill="#E4ECF7">Learning and building new things</text>
+  <text x="931" y="173" class="desc" fill="#E4ECF7">Ideas · Experiments · Creativity</text>
+
+  <path d="M931 188 H1175" stroke="#C7D1DD" opacity="0.35"/>
+  <text x="931" y="210" class="number" fill="#C7D1DD">EXPLORE. BUILD. GROW.</text>
+  <text x="1155" y="210" font-size="25" fill="#D1FF42">↗</text>
+
+</svg>
