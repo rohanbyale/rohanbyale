@@ -292,14 +292,18 @@ Learning & building
 </div>
 
 
+
+## 🏆 GitHub Achievements
+
 <div align="center">
 
-<img
-  src="https://github-profile-trophy.vercel.app/?username=rohanbyale&theme=onestar&no-frame=false&no-bg=true&margin-w=8&row=1"
-  width="100%"
-  alt="GitHub Trophies"
-/>
+<img src="https://img.shields.io/github/stars/rohanbyale?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=D1FF42&labelColor=0D1117" />
+
+<img src="https://img.shields.io/github/followers/rohanbyale?style=for-the-badge&logo=github&label=FOLLOWERS&color=0251B0&labelColor=0D1117" />
+
+<img src="https://img.shields.io/badge/Open%20Source-Contributor-D1FF42?style=for-the-badge&logo=github&labelColor=0D1117" />
 
 </div>
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
