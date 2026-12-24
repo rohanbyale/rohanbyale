@@ -223,7 +223,8 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
 <div align="center">
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanbyale&layout=compact&bg_color=0D1117&title_color=D1FF42&text_color=E4ECF7&border_color=0251B0&hide_border=false"
-    width="65%"
+    width="45%"
+    height="150"
     alt="Most Used Languages"
   />
 </div>
