@@ -220,14 +220,13 @@ Beyond traditional engineering, I love crafting immersive digital experiences by
 
 
 
-<table>
-<tr>
-<td align="center">
-
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=rohanbyale&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-</td>
-</tr>
-</table>
+<div align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohanbyale&layout=compact&bg_color=0D1117&title_color=D1FF42&text_color=E4ECF7&border_color=0251B0&hide_border=false"
+    width="65%"
+    alt="Most Used Languages"
+  />
+</div>
 
 </div>
 
